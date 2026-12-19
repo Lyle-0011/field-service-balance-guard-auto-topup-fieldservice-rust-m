@@ -1,0 +1,17 @@
+[package]
+name = "field-service-balance-guard"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking", "json", "rustls-tls"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+
+[lib]
+name = "field_service_balance_guard"
+path = "src/field_service.rs"
+
+[[bin]]
+name = "field-service"
+path = "src/main.rs"
